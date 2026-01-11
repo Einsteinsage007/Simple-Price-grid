@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+:root {
+  --Teal500: hsl(179, 62%, 43%);
+  --Green400: hsl(71, 73%, 54%);
+  --Teal100: hsl(204, 43%, 93%);
+  --Gray500: hsl(218, 22%, 67%);
+  --Teal5000: hsl(179, 32%, 50%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Karla", sans-serif;
+  background-color: var(--Teal100);
+  font-size: 16px;
+  width: 100%;
+  margin-top: 100px;
+}
+.parent {
+  margin: auto;
+  width: 600px;
+  background-color: white;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.parent h1 {
+  color: var(--Teal500);
+  padding-top: 40px;
+  padding-left: 40px;
+}
+.parent h4 {
+  color: var(--Green400);
+  padding-left: 40px;
+  padding-top: 10px;
+}
+.parent .gain {
+  color: var(--Gray500);
+  padding-left: 40px;
+  padding-top: 15px;
+  padding-bottom: 40px;
+}
+.p2 {
+  display: flex;
+}
+.p2 h3 {
+  padding-left: 40px;
+  padding-top: 40px;
+}
+.semi1 {
+  background-color: var(--Teal500);
+  width: 300px;
+  height: 300px;
+}
+.semi2 {
+  width: 300px;
+  height: 300px;
+  background-color: var(--Teal5000);
+}
+.semi2 h3 {
+  color: white;
+}
+.semi1 h3 {
+  color: white;
+}
+.mini {
+  color: white;
+  opacity: 0.6;
+  text-align: start;
+  padding-top: 35px;
+  padding-left: 30px;
+}
+button {
+  color: white;
+  background-color: var(--Green400);
+  border: 0px;
+  border-radius: 5px;
+  width: 250px;
+  height: 35px;
+}
